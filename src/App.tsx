@@ -14,7 +14,7 @@ function App() {
       {/* SECTION 1 — HERO */}
       <section className="relative h-screen overflow-hidden mb-[-25px]">
         <img
-          src="/images/groupe-sourire.jpg"
+          src={`${import.meta.env.BASE_URL}images/groupe-sourire.jpg`}
           alt="Mélodie avec les enfants qu'elle garde"
           className="absolute inset-0 w-full h-full object-cover object-[50%_15%]"
         />

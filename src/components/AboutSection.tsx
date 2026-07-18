@@ -29,12 +29,12 @@ function AboutSection() {
       <div className="max-w-3xl mx-auto flex flex-col items-center text-center">
         <div className="flex gap-3 mb-10">
           <img
-            src="/images/selfie-bebe.png"
+            src={`${import.meta.env.BASE_URL}images/selfie-bebe.png`}
             alt="Mélodie avec un bébé qu'elle a gardé"
             className="w-28 h-36 md:w-36 md:h-44 object-cover object-[50%_20%] rounded-2xl"
           />
           <img
-            src="/images/bw-cheveux.jpg"
+            src={`${import.meta.env.BASE_URL}images/bw-cheveux.jpg`}
             alt="Mélodie avec les enfants qu'elle garde"
             className="w-28 h-36 md:w-36 md:h-44 object-cover object-[50%_25%] rounded-2xl grayscale"
           />

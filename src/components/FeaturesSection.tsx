@@ -26,7 +26,7 @@ const SERVICES = [
     tagline: "Des soins doux et attentifs, adaptés à chaque étape",
     description:
       "Bain, repas, mise au lit : chaque geste respecte les habitudes que vous m'expliquez. Je m'adapte au rythme de votre enfant pour que la soirée se passe exactement comme à la maison.",
-    image: "/images/bebe-voiture.jpg",
+    image: "images/bebe-voiture.jpg",
     imagePosition: "50% 55%",
   },
   {
@@ -35,7 +35,7 @@ const SERVICES = [
     tagline: "Des moments joyeux et constructifs",
     description:
       "Jeux, lecture d'histoires, dessin, activités créatives... et aide aux devoirs pour les enfants jusqu'à 13 ans. Chaque garde est pensée pour être joyeuse et stimulante.",
-    image: "/images/discussion.jpg",
+    image: "images/discussion.jpg",
     imagePosition: "50% 24%",
   },
   {
@@ -44,7 +44,7 @@ const SERVICES = [
     tagline: "Une présence rassurante, toujours",
     description:
       "Surveillance attentive, sérieux et titulaire du PSC2 (premiers secours). Grâce à mon permis de conduire, je peux me déplacer facilement chez vous, en semaine dès 17h30/18h.",
-    image: "/images/calin-front.jpg",
+    image: "images/calin-front.jpg",
     imagePosition: "50% 22%",
   },
 ];
@@ -193,7 +193,7 @@ function FeaturesSection() {
 
               <div className="mt-6 aspect-video rounded-2xl overflow-hidden bg-black/30">
                 <img
-                  src={service.image}
+                  src={`${import.meta.env.BASE_URL}${service.image}`}
                   alt={service.title}
                   className="w-full h-full object-cover"
                   style={{ objectPosition: service.imagePosition }}
