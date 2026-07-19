@@ -4,10 +4,8 @@ import AboutSection from "./components/AboutSection";
 import AnimalsSection from "./components/AnimalsSection";
 import FeaturesSection from "./components/FeaturesSection";
 
-// TODO(Mélodie): remplacer par ton vrai numéro de téléphone partout où PHONE_NUMBER
-// et PHONE_HREF sont utilisés dans ce projet (Navbar, App, AboutSection, FeaturesSection).
-export const PHONE_NUMBER = "06 12 34 56 78";
-export const PHONE_HREF = "tel:+33612345678";
+export const PHONE_NUMBER = "07 72 16 65 43";
+export const PHONE_HREF = "tel:+33772166543";
 
 function App() {
   return (
