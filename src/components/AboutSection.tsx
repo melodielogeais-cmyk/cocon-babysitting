@@ -43,7 +43,7 @@ function AboutSection() {
         <p className="text-brown text-base md:text-lg leading-relaxed max-w-lg">
           J'ai 21 ans et je garde des enfants depuis plusieurs années, de
           quelques mois à 13 ans. Douce, patiente et attentive, j'ai aussi
-          l'habitude des animaux et je proposerai bientôt du pet-sitting.
+          l'habitude des animaux et je propose également du pet-sitting.
           Titulaire du PSC2 (premiers secours) et du permis de conduire, je
           peux me déplacer directement chez vous, où que vous soyez à
           Bordeaux et alentours.

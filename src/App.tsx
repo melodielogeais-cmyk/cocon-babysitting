@@ -1,6 +1,7 @@
 import { Phone, Camera } from "lucide-react";
 import Navbar from "./components/Navbar";
 import AboutSection from "./components/AboutSection";
+import AnimalsSection from "./components/AnimalsSection";
 import FeaturesSection from "./components/FeaturesSection";
 
 // TODO(Mélodie): remplacer par ton vrai numéro de téléphone partout où PHONE_NUMBER
@@ -64,6 +65,7 @@ function App() {
       </section>
 
       <AboutSection />
+      <AnimalsSection />
       <FeaturesSection />
 
       {/* Small contact strip, anchored by the "Contact" nav link */}

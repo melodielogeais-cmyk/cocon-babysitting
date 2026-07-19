@@ -4,6 +4,7 @@ const LINKS = [
   { label: "Services", href: "#services" },
   { label: "Tarifs", href: "#tarifs" },
   { label: "À propos", href: "#apropos" },
+  { label: "Animaux", href: "#animaux" },
   { label: "Contact", href: "#contact" },
 ];
 
